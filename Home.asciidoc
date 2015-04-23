@@ -1,5 +1,5 @@
-Asciidoc cheatsheet for GitHub
-==============================
+Asciidoc cheatsheet for GitHub Wiki
+===================================
 :toc:
 :toclevels: 1
 :Some attr: Some value
