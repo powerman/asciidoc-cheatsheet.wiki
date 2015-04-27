@@ -759,19 +759,19 @@ mailto:root@localhost[email admin]
 
 ....
 First home
-image:../blob/master/images/icons/home.png[]
+image:blob/master/images/icons/home.png[]
 , second home
-image:../blob/master/images/icons/home.png[Alt text]
+image:blob/master/images/icons/home.png[Alt text]
 .
 
 .Block image
-image::../blob/master/images/icons/home.png[]
-image::../blob/master/images/icons/home.png[Alt text]
+image::blob/master/images/icons/home.png[]
+image::blob/master/images/icons/home.png[Alt text]
 
 .Thumbnail linked to full image
-image:../blob/master/images/font/640-screen2.gif[
+image:blob/master/images/font/640-screen2.gif[
 "My screenshot",width=128,
-link="../blob/master/images/font/640-screen2.gif"]
+link="blob/master/images/font/640-screen2.gif"]
 ....
 
 ++++
@@ -779,19 +779,19 @@ link="../blob/master/images/font/640-screen2.gif"]
 ++++
 
 First home
-image:../blob/master/images/icons/home.png[]
+image:blob/master/images/icons/home.png[]
 , second home
-image:../blob/master/images/icons/home.png[Alt text]
+image:blob/master/images/icons/home.png[Alt text]
 .
 
 .Block image
-image::../blob/master/images/icons/home.png[]
-image::../blob/master/images/icons/home.png[Alt text]
+image::blob/master/images/icons/home.png[]
+image::blob/master/images/icons/home.png[Alt text]
 
 .Thumbnail linked to full image
-image:../blob/master/images/font/640-screen2.gif[
+image:blob/master/images/font/640-screen2.gif[
 "My screenshot",width=128,
-link="../blob/master/images/font/640-screen2.gif"]
+link="blob/master/images/font/640-screen2.gif"]
 
 ++++
 </td></tr>
