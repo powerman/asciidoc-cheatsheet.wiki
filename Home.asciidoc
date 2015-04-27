@@ -759,19 +759,19 @@ mailto:root@localhost[email admin]
 
 ....
 First home
-image:master/images/icons/home.png[]
+image:raw/master/images/icons/home.png[]
 , second home
-image:master/images/icons/home.png[Alt text]
+image:raw/master/images/icons/home.png[Alt text]
 .
 
 .Block image
-image::master/images/icons/home.png[]
-image::master/images/icons/home.png[Alt text]
+image::raw/master/images/icons/home.png[]
+image::raw/master/images/icons/home.png[Alt text]
 
 .Thumbnail linked to full image
-image:master/images/font/640-screen2.gif[
+image:raw/master/images/font/640-screen2.gif[
 "My screenshot",width=128,
-link="master/images/font/640-screen2.gif"]
+link="raw/master/images/font/640-screen2.gif"]
 ....
 
 ++++
@@ -779,19 +779,19 @@ link="master/images/font/640-screen2.gif"]
 ++++
 
 First home
-image:master/images/icons/home.png[]
+image:raw/master/images/icons/home.png[]
 , second home
-image:master/images/icons/home.png[Alt text]
+image:raw/master/images/icons/home.png[Alt text]
 .
 
 .Block image
-image::master/images/icons/home.png[]
-image::master/images/icons/home.png[Alt text]
+image::raw/master/images/icons/home.png[]
+image::raw/master/images/icons/home.png[Alt text]
 
 .Thumbnail linked to full image
-image:master/images/font/640-screen2.gif[
+image:raw/master/images/font/640-screen2.gif[
 "My screenshot",width=128,
-link="master/images/font/640-screen2.gif"]
+link="raw/master/images/font/640-screen2.gif"]
 
 ++++
 </td></tr>
