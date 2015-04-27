@@ -758,44 +758,44 @@ mailto:root@localhost[email admin]
 ++++
 
 ....
+// Use attribute to shorten urls
 :img: raw/master/images
-
 First home
 image:{img}/icons/home.png[]
 , second home
-image:raw/master/images/icons/home.png[Alt text]
+image:{img}/icons/home.png[Alt text]
 .
 
 .Block image
-image::raw/master/images/icons/home.png[]
-image::raw/master/images/icons/home.png[Alt text]
+image::{img}/icons/home.png[]
+image::{img}/icons/home.png[Alt text]
 
 .Thumbnail linked to full image
-image:raw/master/images/font/640-screen2.gif[
+image:{img}/font/640-screen2.gif[
 "My screenshot",width=128,
-link="raw/master/images/font/640-screen2.gif"]
+link="{img}/font/640-screen2.gif"]
 ....
 
 ++++
 </td><td class=cheatsheet-render>
 ++++
 
+// Use attribute to shorten urls
 :img: raw/master/images
-
 First home
 image:{img}/icons/home.png[]
 , second home
-image:raw/master/images/icons/home.png[Alt text]
+image:{img}/icons/home.png[Alt text]
 .
 
 .Block image
-image::raw/master/images/icons/home.png[]
-image::raw/master/images/icons/home.png[Alt text]
+image::{img}/icons/home.png[]
+image::{img}/icons/home.png[Alt text]
 
 .Thumbnail linked to full image
-image:raw/master/images/font/640-screen2.gif[
+image:{img}/font/640-screen2.gif[
 "My screenshot",width=128,
-link="raw/master/images/font/640-screen2.gif"]
+link="{img}/font/640-screen2.gif"]
 
 ++++
 </td></tr>
