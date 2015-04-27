@@ -780,6 +780,8 @@ link="raw/master/images/font/640-screen2.gif"]
 </td><td class=cheatsheet-render>
 ++++
 
+:img: raw/master/images
+
 First home
 image:{img}/icons/home.png[]
 , second home
