@@ -758,8 +758,10 @@ mailto:root@localhost[email admin]
 ++++
 
 ....
+:img: raw/master/images
+
 First home
-image:raw/master/images/icons/home.png[]
+image:{img}/icons/home.png[]
 , second home
 image:raw/master/images/icons/home.png[Alt text]
 .
@@ -779,7 +781,7 @@ link="raw/master/images/font/640-screen2.gif"]
 ++++
 
 First home
-image:raw/master/images/icons/home.png[]
+image:{img}/icons/home.png[]
 , second home
 image:raw/master/images/icons/home.png[Alt text]
 .
