@@ -2,6 +2,7 @@ Asciidoc cheatsheet for GitHub Wiki
 ===================================
 :toc:
 :toclevels: 1
+:toc-placement: manual
 :Some attr: Some value
 
 toc::[]
